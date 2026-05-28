@@ -4,6 +4,7 @@ use core::time::Duration;
 use std::env;
 
 /*
+Source: https://github.com/imShara/l5p-kbl
 Lenovo Legion 5i Pro 2022:
 
 Vendor = 048D
@@ -42,8 +43,6 @@ UNUSED ........... 00
 UNUSED ........... 00
 UNUSED ........... 00
 UNUSED ........... 00
-
-Payload description source: https://github.com/imShara/l5p-kbl
 */
 
 fn main() {
@@ -106,7 +105,7 @@ fn main() {
                 effect = 0x06;
             }
             _ => {
-                println!("Invalid input parameter!!!");
+                println!("Invalid input parameter");
                 return;
             }
         };
@@ -216,6 +215,6 @@ fn main() {
         }
     };
 
-    // Amazing! The keyboard device should now have the color specified by the user.
+    // The keyboard device should now have the color specified by the user.
     println!("Successfully updated the keyboard light ({transfered_bytes} bytes)");
 }
